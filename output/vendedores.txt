@@ -1,0 +1,10 @@
+TI;3989;Jhon;Fernández
+CC;6094;María;López
+CC;9185;Carlos;López
+CC;2003;Camila;Rodríguez
+TI;9123;Camila;Martínez
+CE;4743;María;Fernández
+CE;9540;Laura;Ramírez
+CC;9145;Ana;Gómez
+TI;1761;Luisa;Palacios
+CE;3099;Ana;López
